@@ -1,0 +1,18 @@
+Welcome to the meta-edison wiki!
+
+# Introduction
+
+Meta-edison is a layer to add Intel edison board support in yocto opensource with no dependencies in Intel releases by keeping changes minimal and be able to move easier from Yocto versions. Keeping kernel changes minimal we should be able to migrate to newer kernels and also customize images by adding/removing libraries and applications is the intention for this project in order to have an embedded platform suitable for agile proof of concept and/or possible products.
+
+# Working with Yocto
+
+## fido (1.8)
+
+Download Yocto fido release branch
+
+    git clone -b fido git://git.yoctoproject.org/poky
+    cd poky; export POKYSRC=`pwd`
+
+Download meta-edison fido layer branch (*WIP*)
+
+    git clone -b fido git@github.com:icepeda/meta-edison.git
