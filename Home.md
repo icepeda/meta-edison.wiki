@@ -27,3 +27,21 @@ Download Yocto fido release branch
 Download meta-edison fido layer branch (*WIP*)
 
     git clone -b fido git@github.com:icepeda/meta-edison.git
+
+# Build edison image
+
+Set build environment
+
+    source oe-init-build-env
+
+Include meta-edison layer path into _conf/bblayers.conf_ ie
+
+    /home/user/poky/meta-edison \
+
+Use the edison configuration in meta-edison layer
+
+    cp ${POKYSRC}/meta-edison/conf/local.conf conf/local.conf
+
+Finally build the edison image
+
+    bitbake edison-image
