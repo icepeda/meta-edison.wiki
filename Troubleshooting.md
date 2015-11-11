@@ -1,0 +1,15 @@
+## ERROR: Applying patch readline-dispatch-multikey.patch
+
+Error caused because _readline-dispatch-multikey.patch_ is already merged into *readline* source code. It can be fixed by removing the patch in the _meta/recipes-core/readline/readline_6.3.bb_ recipe:
+
+    diff --git a/meta/recipes-core/readline/readline_6.3.bb b/meta/recipes-core/readline/readline_6.3.bb
+    index 03132db..2ae73ea 100644
+    --- a/meta/recipes-core/readline/readline_6.3.bb
+    +++ b/meta/recipes-core/readline/readline_6.3.bb
+    @@ -1,7 +1,6 @@
+     require readline.inc
+     
+    -SRC_URI_append = " file://readline63-003 \
+    -                   file://readline-dispatch-multikey.patch"
+    +SRC_URI_append = " file://readline63-003"
+     
