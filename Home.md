@@ -6,6 +6,17 @@ Meta-edison is a layer to add Intel edison board support in yocto opensource wit
 
 # Working with Yocto
 
+## daisy (1.6)
+
+Download Yocto daisy release branch
+
+    git clone -b daisy git://git.yoctoproject.org/poky
+    cd poky; export POKYSRC=`pwd`
+
+Download meta-edison daisy layer branch
+
+    git clone -b daisy git@github.com:icepeda/meta-edison.git
+
 ## fido (1.8)
 
 Download Yocto fido release branch
