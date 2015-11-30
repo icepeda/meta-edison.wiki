@@ -45,3 +45,13 @@ Use the edison configuration in meta-edison layer
 Finally build the edison image
 
     bitbake edison-image
+
+# Flashing edison image
+
+Run the __postBuild.sh__ script to prepare the image built for flashing via usb
+
+    ../meta-edison/scripts/flash/postBuild.sh
+
+Finally flash all images running __flashall.sh__ as root script and follow the instructions from the script.
+
+     sudo toFlash/flashall.sh
