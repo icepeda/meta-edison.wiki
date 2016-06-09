@@ -19,3 +19,10 @@ Error caused because git is considering especial character for colors in termina
 
     git config --global color.branch never
 
+## ERRORL fatal: repository 'http://git.eclipse.org/gitroot/paho/org.eclipse.paho.mqtt.c.git/' not found
+
+Error is caused by missing repo, it can be solved by editing:
+${POKYSRC}/meta-edison/recipes-connectivity/paho-mqtt/paho-mqtt_3.1.bb
+
+SRC_URI = "git://github.com/eclipse/paho.mqtt.c.git;protocol=http \
+           file://makefile.patch"
