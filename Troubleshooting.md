@@ -33,7 +33,7 @@ Error caused because host is using gcc5 compiler, need to add CPP Flags by apply
 
     git cherry-pick e118d98
 
-## ERROR: Compiling 5.1.1
+## ERROR: Compiling GMP 5.1.1
 
 Error caused because host is using gcc5 compiler, just update to version 6.0.0:
 
