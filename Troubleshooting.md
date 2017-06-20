@@ -32,3 +32,9 @@ SRC_URI = "git://github.com/eclipse/paho.mqtt.c.git;protocol=http \
 Error caused because host is using gcc5 compiler, need to add CPP Flags by applying patch to Poky:
 
     git cherry-pick e118d98
+
+## ERROR: Compiling 5.1.1
+
+Error caused because host is using gcc5 compiler, just update to version 6.0.0:
+
+    git cherry-pick 64df4e4 1bec8d6 25bf76a
