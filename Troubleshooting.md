@@ -56,3 +56,9 @@ Error caused because host is using gcc5 compiler, need to add C Flags by modifyi
      
      do_configure () {
             ${S}/configure ${EXTRA_OECONF}
+
+## ERROR: Compiling binutils 2.24
+
+Error caused because host is using gcc5 compiler, just apply the patch to fix:
+
+    git cherry-pick 45d0819
