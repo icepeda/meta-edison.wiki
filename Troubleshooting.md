@@ -26,3 +26,9 @@ ${POKYSRC}/meta-edison/recipes-connectivity/paho-mqtt/paho-mqtt_3.1.bb
 
 SRC_URI = "git://github.com/eclipse/paho.mqtt.c.git;protocol=http \
            file://makefile.patch"
+
+## ERROR: Compiling ncurses-native 5.9
+
+Error caused because host is using gcc5 compiler, need to add CPP Flags by applying patch to Poky:
+
+    git cherry-pick e118d98
