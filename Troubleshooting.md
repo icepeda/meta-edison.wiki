@@ -33,8 +33,26 @@ Error caused because host is using gcc5 compiler, need to add CPP Flags by apply
 
     git cherry-pick e118d98
 
-## ERROR: Compiling GMP 5.1.1
+## ERROR: Compiling gmp 5.1.1
 
 Error caused because host is using gcc5 compiler, just update to version 6.0.0:
 
     git cherry-pick 64df4e4 1bec8d6 25bf76a
+
+## ERROR: Compiling eglibc cross-localdef-native 2.19
+
+Error caused because host is using gcc5 compiler, need to add C Flags by modifying _meta/recipes-core/eglibc/cross-localedef-native_2.19.bb_ recipe:
+
+    diff --git a/meta/recipes-core/eglibc/cross-localedef-native_2.19.bb b/meta/recipes-core/eglibc/cross-localedef-native_2.19.bb
+    index 3ce0e1d..e2d0960 100644
+    --- a/meta/recipes-core/eglibc/cross-localedef-native_2.19.bb
+    +++ b/meta/recipes-core/eglibc/cross-localedef-native_2.19.bb
+    @@ -36,7 +36,7 @@ do_move_ports() {
+     }
+     
+     EXTRA_OECONF = "--with-glibc=${WORKDIR}/eglibc-${PV}/libc"
+    -CFLAGS += "-DNOT_IN_libc=1"
+    +CFLAGS += "-DNOT_IN_libc=1 -fgnu89-inline"
+     
+     do_configure () {
+            ${S}/configure ${EXTRA_OECONF}
